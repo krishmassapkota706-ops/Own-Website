@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Krishmas Sapkota, Computer Science student focused on software development, AI, and systems programming.">
+    <title>Krishmas Sapkota | Portfolio</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav id="desktop-nav" aria-label="Main navigation">
+            <a class="logo" href="#profile">Krishmas Sapkota</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+
+        <nav id="hamburger-nav" aria-label="Mobile navigation">
+            <a class="logo" href="#profile">Krishmas Sapkota</a>
+            <div class="hamburger-menu">
+                <button class="hamburger-icon" type="button" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="menu-links" id="mobile-menu">
+                    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                    <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
+                    <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                    <li><a href="#contact" onclick="toggleMenu()">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- PROFILE -->
+        <section id="profile" class="profile-section">
+            <div class="section__pic-container profile-photo">
+                <img src="assets/Profile-Pic.jpg" alt="Krishmas Sapkota">
+            </div>
+
+            <div class="section__text">
+                <p class="section__text__p1">Hello, I'm</p>
+                <h1 class="title">Krishmas Sapkota</h1>
+                <p class="section__text__p2">Computer Science Student | Software &amp; AI</p>
+                <p class="profile-intro">
+                    I'm a Computer Science student with a keen interest in software development and artificial intelligence.
+                    I enjoy building practical solutions, exploring new technologies, and tackling challenging problems.
+                    My experience spans programming, machine learning, systems development, and hardware-related projects.
+                    I'm always looking to expand my skills and turn creative ideas into useful technology.
+                </p>
+
+                <div class="btn-container">
+                    <a class="btn btn-color-2" href="assets/" target="_blank" rel="noopener noreferrer">Download Resume</a>
+                    <a class="btn btn-color-1" href="#contact">Contact Info</a>
+                </div>
+
+                <div id="socials-container">
+                    <a href="https://www.linkedin.com/in/krishmas-sapkota-6023032b9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                        <img src="assets/linkedin.png" alt="" class="icon">
+                    </a>
+                    <a href="https://github.com/krishmassapkota706-ops" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                        <img src="assets/github.png" alt="" class="icon">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="page-section">
+            <p class="section__text__p1">Get To Know More</p>
+            <h2 class="title">About Me</h2>
+
+            <div class="section-container about-layout">
+                <div class="section__pic-container about-photo">
+                    <img src="assets/Profile-Pic2.jpg" alt="Krishmas Sapkota outdoors">
+                </div>
+
+                <div class="about-details-container">
+                    <div class="about-containers">
+                        <div class="details-container">
+                            <img src="assets/experience.png" alt="" class="icon">
+                            <h3>Experience</h3>
+                            <p>Member Service Attendant<br>Miller Wellness Center · Aug 2025–Present</p>
+                            <p>Manufacturing Engineering Student<br>Daktronics · May 2025–Aug 2026</p>
+                        </div>
+
+                        <div class="details-container">
+                            <img src="assets/education.png" alt="" class="icon">
+                            <h3>Education</h3>
+                            <p>
+                                B.S. Computer and Information Science<br>
+                                Biomedical Engineering Minor<br>
+                                South Dakota State University<br>
+                                Expected Dec 2028
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="text-container">
+                        <p>
+                            I am a junior at South Dakota State University, pursuing a minor in Biomedical Engineering.
+                            My interests span software development, applied artificial intelligence, systems programming, and the connection
+                            between software and hardware. Through academic and personal projects, I have worked with Python, C, C++,
+                            machine-learning tools, and network programming. My work and team experiences have also strengthened my
+                            communication, problem-solving, and collaboration skills. I enjoy learning new technologies and building
+                            practical solutions to challenging problems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <a class="section-arrow" href="#experience" aria-label="Go to technical skills">
+                <img src="assets/arrow.png" alt="" class="icon">
+            </a>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section id="experience" class="page-section">
+            <p class="section__text__p1">Explore My</p>
+            <h2 class="title">Technical Skills</h2>
+
+            <div class="about-containers skills-layout">
+                <div class="details-container">
+                    <h3 class="experience-sub-title">Programming &amp; Software</h3>
+                    <div class="article-container">
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>Python</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>C</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>C++</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>JavaScript</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>HTML &amp; CSS</h4><p>Project Experience</p></div></article>
+                    </div>
+                </div>
+
+                <div class="details-container">
+                    <h3 class="experience-sub-title">AI, Systems &amp; Hardware</h3>
+                    <div class="article-container">
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>MediaPipe</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>TensorFlow</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>TCP Sockets</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>Arduino</h4><p>Project Experience</p></div></article>
+                        <article><img src="assets/checkmark.png" alt="" class="icon"><div><h4>NumPy</h4><p>Project Experience</p></div></article>
+                    </div>
+                </div>
+            </div>
+            <a class="section-arrow" href="#projects" aria-label="Go to projects">
+                <img src="assets/arrow.png" alt="" class="icon">
+            </a>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="page-section">
+            <p class="section__text__p1">Selected Technical Work</p>
+            <h2 class="title">Projects</h2>
+
+            <div class="project-grid">
+                <article class="details-container color-container project-card">
+                    <div class="project-visual project-visual-ai"><span>AI</span><small>GESTURE RECOGNITION</small></div>
+                    <h3 class="project-title">Sleight-of-Hand Cheat Detector</h3>
+                    <p class="project-description">
+                        Co-developed a video-based gesture-recognition system to identify suspicious hand behaviors.
+                        Built a 1,662-feature-per-frame pipeline with MediaPipe Holistic and a stacked TensorFlow
+                        LSTM model, achieving 92% classification accuracy.
+                    </p>
+                    <p class="project-tech">Python · MediaPipe · TensorFlow · LSTM</p>
+                    <div class="btn-container">
+                    <a href="https://github.com/krishmassapkota706-ops/Deep-Learning"
+                        class="btn btn-color-2 project-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                         GitHub
+                         </a>
+                    </div>
+                </article>
+
+                <article class="details-container color-container project-card">
+                    <div class="project-visual project-visual-svd"><span>SVD</span><small>IMAGE COMPRESSION</small></div>
+                    <h3 class="project-title">SVD Image Compression</h3>
+                    <p class="project-description">
+                        Implemented image compression with Singular Value Decomposition and low-rank approximations.
+                        Compared storage savings with reconstruction quality and error across compression levels,
+                        reaching up to 99.35% lower storage requirements in testing.
+                    </p>
+                    <p class="project-tech">Python · NumPy · Linear Algebra</p>
+                    <div class="btn-container">
+                    <a href="https://github.com/krishmassapkota706-ops/SVD-IMGCompression"
+                        class="btn btn-color-2 project-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                         GitHub
+                         </a>
+                    </div>
+                </article>
+
+                <article class="details-container color-container project-card">
+                    <div class="project-visual project-visual-tcp"><span>TCP</span><small>CLIENT–SERVER SYSTEM</small></div>
+                    <h3 class="project-title">Cloud File System over TCP Sockets</h3>
+                    <p class="project-description">
+                        Built a multithreaded Python client-server file system that supports remote file uploads,
+                        downloads, directory listing, and directory creation over raw TCP sockets.
+                    </p>
+                    <p class="project-tech">Python · TCP Sockets · Multithreading</p>
+                     <div class="btn-container">
+                    <a href="https://github.com/krishmassapkota706-ops/TCP-Sockets"
+                        class="btn btn-color-2 project-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                         GitHub
+                         </a>
+                    </div> 
+                </article>
+
+                <article class="details-container color-container project-card">
+                    <div class="project-image-wrap">
+                        <img src="assets/Project-1.png" alt="GameBreak game interface" class="project-img">
+                    </div>
+                    <h3 class="project-title">GameBreak</h3>
+                    <p class="project-description">
+                        A JavaScript quick-game project built to practice interactive web development and game logic.
+                    </p>
+                    <p class="project-tech">HTML · CSS · JavaScript</p>
+                    <div class="btn-container">
+                        <a class="btn btn-color-2 project-btn" href="https://github.com/krishmassapkota706-ops/GameBreak"
+                            target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="btn btn-color-2 project-btn" href="assets/Project-1.png"
+                            target="_blank" rel="noopener noreferrer">Preview</a>
+                    </div>
+                </article>
+            </div>
+            <a class="section-arrow" href="#contact" aria-label="Go to contact">
+                <img src="assets/arrow.png" alt="" class="icon">
+            </a>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="page-section contact-section">
+            <p class="section__text__p1">Get In Touch</p>
+            <h2 class="title">Contact Me</h2>
+            <div class="contact-info-upper-container">
+                <div class="contact-info-container">
+                    <img src="assets/email.png" alt="" class="icon contact-icon">
+                    <p><a href="mailto:krishmassapkota70@gmail.com">krishmassapkota70@gmail.com</a></p>
+                </div>
+                <div class="contact-info-container">
+                    <img src="assets/linkedin.png" alt="" class="icon contact-icon">
+                    <p><a href="https://www.linkedin.com/in/krishmas-sapkota-6023032b9" target="_blank" rel="noopener noreferrer">Krishmas Sapkota</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Footer navigation">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+        <p>Copyright &#169; 2026 Krishmas Sapkota. All Rights Reserved</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
